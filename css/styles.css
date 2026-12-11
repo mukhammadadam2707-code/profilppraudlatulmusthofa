@@ -11046,3 +11046,31 @@ p {
 .address strong {
   font-size: 1.2rem;
 }
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 650ms ease, transform 650ms ease;
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+img.scroll-reveal {
+  transform: scale(0.97);
+}
+
+img.scroll-reveal.is-visible {
+  transform: scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal,
+  img.scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
